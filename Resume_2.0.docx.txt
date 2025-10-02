@@ -1,0 +1,93 @@
+Job Description:
+SOFTWARE ENGINEER GOOGLE
+
+Resume Text:
+Stewart Geisz
+
+(314)-707-6738                                                                                                                                   stewart.s.geisz@vanderbilt.edu           
+
+Skills
+
+C++, Java, Python, JavaScript, Rust, Prolog, Racket, Typescript, MongoDB, ExpressJS, React, NodeJS, html, CSS, Heroku, Render, Final Cut Pro, Logic Pro X, Tensorflow, Pytorch, Docker, Kubernetes, 
+
+Education
+
+Vanderbilt University											     Nashville, TN
+
+Bachelor of Science Degree in Computer Science							               December 2026
+
+	Cumulative GPA: 3.6/4.0	 
+
+Honors: Dean’s list, Curb Scholar
+
+Relevant coursework: Machine Learning, Operating Systems, Data Structures, Algorithms, Databases, Cloud Computing
+
+Westminster Christian Academy									     St. Louis, MO
+
+Cumulative GPA 4.56											          May 2022
+
+Honors: National Merit Commended Scholar, Duo Interpretation 3rd place in State competition
+
+Projects
+
+Vanderbilt SideQuest									  August 2024 – November 2024
+
+MERN(MongoDB, ExpressJS, React, NodeJS, Render, Heroku, AWS)			                 
+
+Job posting app to connect Vanderbilt students
+
+AWS S3 buckets for image collection and storage
+
+Research: Bidirectional Learning Heuristic Search algorithm				              March 2024 – May 2024	                 
+
+Start search from both start and end state, learning heuristic vs Manhattan or Pythagorean, learn as you go
+
+23% average faster than Dijkstra’s Algorithm
+
+1 of a kind algorithm, combining 2 successful search algorithm strategies
+
+Machine Learning with Literature Date Prediction 					   August 2024 – December 2024
+
+TF IDF bag of words processing with stemming and lemmatizing storing books with a word count hashmap
+
+SVM(Support Vector Machine) can predict within 31.7 years of accuracy from a range of 500 years 1500-2000AD
+
+Captcha Image Processing Machine Learning Project                    				             March 2024 – April 2024
+
+Distinguish from 10 types of vehicles in pictures
+
+Using Principle Component Analysis, Gaussian Discriminant Analysis, Convolutional Neural Networks (ResNet 18)
+
+95.7% accuracy, but 99% accuracy with specific vehicle types
+
+Professional Experience
+
+Gondwana, Dicteit.com.								             Prague 2, Czech Republic
+
+AI Transcription and Software Development Intern (MERN w/ python)	 		         February 2024 – May 2024
+
+Developed forms feature to autocomplete a JSON and make a pretty form based on transcription of conversation
+
+Developed 12 default forms for grading, medical, law, business meeting, etc.
+
+Managed a team of 3 other coders to offshore work, multicultural exchange
+
+Gateway Fiber						     						     St. Louis, MO
+
+Door to Door Sales agent								              June 2024 - August 2024
+
+Highest Performing Sales agent for 60% of the months I was there.
+
+4000+ Doors Knocked on with 70+ orders. 9.7% close rate (from those who answered the door, many don’t)
+
+Organization of public events to sponsor and advertise within the community
+
+Lavner Education at Washington University in St. Louis							     St. Louis, MO
+
+Instructor and IT intern									              June 2023 - August 2023
+
+Instructed class of 15+ students in Machine Learning application of Artificial Intelligence.
+
+Constructed original lesson plans about Tech startup structure and history, AI, and Cybersecurity.
+
+Educated students aged 7-13 how to use video and sound production software.

@@ -1,0 +1,61 @@
+Stewart S. Geisz  
+(314)-707-6738  
+stewart.s.geisz@vanderbilt.edu  
+
+SUMMARY  
+Dynamic and results-driven Computer Science graduate with a strong foundation in software development and project management. Proven ability to lead teams and manage projects effectively, with a focus on AI and machine learning applications. Seeking to leverage technical expertise and leadership skills as a Project Manager at Apple.
+
+SKILLS  
+- Programming Languages: C++, Java, Python, JavaScript, Rust, Prolog, Racket, Typescript  
+- Web Development: MongoDB, ExpressJS, React, NodeJS, HTML, CSS  
+- Cloud & DevOps: Heroku, Render, Docker, Kubernetes, AWS  
+- Machine Learning: Tensorflow, Pytorch, SVM, CNN  
+- Tools: Final Cut Pro, Logic Pro X  
+
+EXPERIENCE  
+
+Gondwana, Dicteit.com, Prague 2, Czech Republic  
+AI Transcription and Software Development Intern (MERN w/ Python)  
+February 2024 – May 2024  
+- Spearheaded the development of a forms feature to automate JSON transcription, enhancing user interface design.  
+- Created 12 default forms for diverse sectors including grading, medical, law, and business, improving workflow efficiency.  
+- Led a multicultural team of 3 developers, fostering collaboration and effective project execution.  
+
+Gateway Fiber, St. Louis, MO  
+Door to Door Sales Agent  
+June 2024 - August 2024  
+- Achieved top sales performance, leading the team for 60% of the tenure.  
+- Successfully closed 70+ orders from over 4000 door knocks, maintaining a 9.7% close rate.  
+- Organized community events to boost brand visibility and engagement.  
+
+Lavner Education at Washington University in St. Louis, St. Louis, MO  
+Instructor and IT Intern  
+June 2023 - August 2023  
+- Delivered engaging lessons on AI and machine learning to a class of 15+ students.  
+- Developed original curriculum on tech startup structures, AI, and cybersecurity.  
+- Guided students aged 7-13 in mastering video and sound production software.  
+
+EDUCATION  
+
+Vanderbilt University, Nashville, TN  
+Bachelor of Science in Computer Science  
+December 2026  
+- GPA: 3.6/4.0  
+- Honors: Dean’s List, Curb Scholar  
+- Relevant Coursework: Machine Learning, Operating Systems, Data Structures, Algorithms, Databases, Cloud Computing  
+
+Westminster Christian Academy, St. Louis, MO  
+May 2022  
+- GPA: 4.56  
+- Honors: National Merit Commended Scholar  
+
+ADDITIONAL  
+
+Projects  
+- Vanderbilt SideQuest: Developed a job posting app using MERN stack, integrating AWS S3 for image storage.  
+- Bidirectional Learning Heuristic Search Algorithm: Innovated a search algorithm 23% faster than Dijkstra’s.  
+- Machine Learning with Literature Date Prediction: Achieved prediction accuracy within 31.7 years over a 500-year range.  
+- Captcha Image Processing: Attained 95.7% accuracy in vehicle type identification using advanced ML techniques.  
+
+Awards  
+- Duo Interpretation 3rd place in State competition

@@ -1,0 +1,6 @@
+{
+    "name": "modern",
+    "font": "Calibri",
+    "fontSize": 11,
+    "sectionOrder": ["HEADER", "SKILLS", "EXPERIENCE", "EDUCATION", "PROJECTS"]
+  }
